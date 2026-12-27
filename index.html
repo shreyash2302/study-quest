@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0b14">
+  <title>Study Quest | The Hunter System</title>
+  <link rel="preload" href="/assets/shadow-hunter.webp" as="image">
+  <link rel="stylesheet" href="/assets/fonts.css">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.mjs"></script>
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+  <aside class="sidebar">
+    <a class="brand" href="#Today" aria-label="Study Quest overview">
+      <span class="brand-mark" aria-hidden="true"><i></i></span>
+      <span><strong>STUDY<span>QUEST</span></strong><small>HUNTER SYSTEM</small></span>
+    </a>
+    <nav id="nav" aria-label="Hunter System"></nav>
+    <div class="sidebar-footer" id="sidebar-profile"></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <div class="breadcrumb" id="breadcrumb"><span>System</span><span aria-hidden="true">/</span><strong>Overview</strong></div>
+      <div class="connection">
+        <time id="current-date"></time>
+        <span class="system-state" id="system-state"><i></i> Connecting</span>
+      </div>
+    </header>
+    <div id="sync-alert" class="sync-alert" hidden></div>
+    <main id="app" tabindex="-1" aria-busy="true">
+      <div class="hero frame skeleton" aria-hidden="true"></div>
+      <p class="loading" role="status">Loading Hunter profile…</p>
+    </main>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
